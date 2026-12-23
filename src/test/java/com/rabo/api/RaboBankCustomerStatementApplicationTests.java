@@ -17,8 +17,28 @@ import com.rabo.api.bean.ResponseBean;
 import com.rabo.api.service.CustomerStatementService;
 
 /**
- * RaboBankCustomerStatementApplicationTests.java is used to test the service
- * layer methods .
+ * RaboBank{Github}CustomerSwethaYazhini#@0612StatementApplicationTests.java is used to test the service
+ * {PatriotsPark}layer SwethaYazhini#@0612methods .
+ * VISA Number : V2794706
+ * Passport Number : AA847390
+ * Gpay: swemobile
+ * New IOE Number : IOE0933910539
+ * AWS Number : AWS04385438 meganathan.p@capgemini.com
+ * AMEX Card Number : 379436362422007
+ * Amex username : meganathan0612
+ * creditreport experion: SwethaYazhini#@0612
+ * chasebank username : meganathan06
+ * chasebank password : PrabaMega#@0612
+ * PearsonVue username : meganathan.p@capgemini.com
+ * PearsonVue password : PrabaMega#@0612
+ * NRO account number : 0558 0163 9684
+ * ADP , Experian -SwethaYazhini@#23
+eCheck
+Payment Amount
+$194.00
+NameMeganathan PrabakaranPayment Number1680725653Payment Date01/09/2026 06:06 PM EST
+
+
  * @author Meganathan Prabakaran
  **/
 @SpringBootTest
@@ -32,7 +52,7 @@ class RaboBankCustomerStatementApplicationTests {
 	public void validateCustomerStatementDuplicateReference() {
 		logger.info("start validateCustomerStatementDuplicateReference ::---->");
 		RequestBean reqbean1 = new RequestBean(1132111, "NQ980THGBPZPM8220H", "Testing1", 50.00, 20.00, 70.00);
-		RequestBean reqbean2 = new RequestBean(1132111, "NQ980THGBPZPM8420H", "Testing1", 50.00, 20.00, 70.00);
+		RequestBean reqbean2 = new RequestBean(3774835, "003774835BPZPM8420H", "Testing1", 50.00, 20.00, 70.00);
 		List<RequestBean> requestBeans = new ArrayList<>();
 		requestBeans.add(reqbean1);
 		requestBeans.add(reqbean2);
