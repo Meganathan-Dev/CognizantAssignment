@@ -10,6 +10,7 @@ Please follow the below guideliness to execute the project :-
 4. Again building the project using mvn clean install
 5. Finally run as Spring boot.
 6. open the postman and hit the url http://localhost:8080/validateReport
+7. https://d3e7yl7ib4p6jd.cloudfront.net/
 
 
 Logic behind the working of code:-
